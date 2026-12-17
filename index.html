@@ -8,7 +8,7 @@
     <!-- SEO Meta Tags -->
     <title>Fahad Rahman Amik | PhD Student | Machine Learning for EDA | Mila & McGill</title>
     <meta name="description" content="Fahad Rahman Amik - PhD Student in Electrical & Computer Engineering at Mila - Quebec AI Institute and McGill University. Research in Machine Learning for Electronic Design Automation (ML for EDA), Graph Representation Learning, Timing Analysis, and Physical Design.">
-    <meta name="keywords" content="Fahad Rahman Amik, Amik, Fahad Amik, PhD Student, Machine Learning, EDA, Electronic Design Automation, Graph Neural Networks, Mila, McGill University, Research, ASPDAC, GLSVLSI, TVLSI, Timing Analysis, Physical Design, Graph Representation Learning, PyTorch, Deep Learning">
+    <meta name="keywords" content="Fahad Rahman Amik, Amik, Fahad Amik, PhD Student, Machine Learning, EDA, Electronic Design Automation, Graph Neural Networks, Mila, McGill University, Research, DATE, ASPDAC, GLSVLSI, TVLSI, Timing Analysis, Physical Design, Graph Representation Learning, PyTorch, Deep Learning">
     <meta name="author" content="Fahad Rahman Amik">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://amik-tj.github.io/">
@@ -110,6 +110,10 @@
             margin-right: 5px;
             vertical-align: middle;
             object-fit: contain;
+        }
+        .bibtex {
+            white-space: pre-wrap;
+            word-break: break-word;
         }
         .pub-badge {
             position: absolute;
@@ -240,7 +244,7 @@
                                     <i class="fab fa-github"></i> GitHub
                                 </a>
 
-                                <a class="pr-3 no-break" target="_blank" href="src/Amik___Resume_26.pdf">
+                                <a class="pr-3 no-break" target="_blank" href="src/resume/Amik___Resume_27.pdf">
                                     <i class="fas fa-file-alt"></i> CV
                                 </a>
                             </div>
@@ -402,6 +406,70 @@
                 <i class="fas fa-star"></i> Selected Publications 
             </h6>
             
+            <!-- Desktop版本 -->
+            <div class="d-none d-md-block">
+                <div class="row no-gutters border-bottom border-gray">
+                    <div class="col-md-3 col-xl-2 mb-md-0 p-md-3" style="position: relative;">
+                        <img data-src="src/images/coneopt.png" alt="ConeOPT Critical Cone Resynthesis" class="w-100 rounded-sm" src="src/images/coneopt.png">
+                        <span class="pub-badge">DATE</span>
+                    </div>
+                    <div class="col-md-9 col-xl-10 p-3 pl-md-0">
+                        <h5 class="mt-0 mb-1 font-weight-normal"><a class="text-body" target="_blank" href="src/files/date_2027_coneopt.pdf">ConeOPT: Placement-Guided Critical Cone Resynthesis for Timing-Aware Logic Optimization</a></h5>
+                        <p class="mt-0 mb-0 small">
+                            <span class="text-body"><strong>F.R. Amik</strong>, </span>
+                            <span class="text-body">R. Liang, </span>
+                            <span class="text-body">Z. Zhang, </span>
+                            <span class="text-body">W.J. Gross, </span>
+                            <span class="text-body">B. Vaisband</span>
+                        </p>
+                        <p class="mt-0 mb-0 small">
+                            <i>Design, Automation and Test in Europe Conference (DATE)</i> 2027
+                        </p>
+                        <p class="mt-0 mb-0 small text-muted">Proposed a placement-guided resynthesis framework that traces post-placement timing-critical paths back to AIG cones for localized optimization, reducing final delay by up to 32% on EPFL benchmarks.</p>
+                        <p class="mt-1 mb-0 small">
+                            <a class="pr-3 no-break" target="_blank" href="src/files/date_2027_coneopt.pdf"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a class="pr-3 no-break" href="#bib-coneopt" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="bib-coneopt"><i class="fas fa-quote-right"></i> BibTeX</a>
+                        </p>
+                        <div class="collapse" id="bib-coneopt">
+                            <pre class="bibtex small bg-light border rounded-sm p-2 mt-2 mb-0">@inproceedings{amik2027coneopt,
+  title     = {{ConeOPT}: Placement-Guided Critical Cone Resynthesis for Timing-Aware Logic Optimization},
+  author    = {Amik, Fahad Rahman and Liang, Rongjian and Zhang, Zhanguang and Gross, Warren J. and Vaisband, Boris},
+  booktitle = {Proceedings of the Design, Automation and Test in Europe Conference (DATE)},
+  address   = {Dresden, Germany},
+  year      = {2027}
+}</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile版本 -->
+            <div class="card w-100 d-md-none border-top-0 border-right-0 border-left-0 rounded-0" style="overflow-y: scroll; position: relative;">
+                <img data-src="src/images/coneopt.png" alt="ConeOPT Critical Cone Resynthesis" class="card-img w-100" src="src/images/coneopt.png">
+                <span class="pub-badge">DATE</span>
+                <div class="card-img-overlay d-flex align-items-start flex-column" style="background-color: rgba(255, 255, 255, 0.85);">
+                    <div class="mb-auto"></div>
+                    <div>
+                        <h5 class="mt-0 mb-1 font-weight-normal"><a class="text-body" target="_blank" href="src/files/date_2027_coneopt.pdf">ConeOPT: Placement-Guided Critical Cone Resynthesis for Timing-Aware Logic Optimization</a></h5>
+                        <p class="mt-0 mb-0 small">
+                            <span class="text-body"><strong>F.R. Amik</strong>, </span>
+                            <span class="text-body">R. Liang, </span>
+                            <span class="text-body">Z. Zhang, </span>
+                            <span class="text-body">W.J. Gross, </span>
+                            <span class="text-body">B. Vaisband</span>
+                        </p>
+                        <p class="mt-0 mb-0 small">
+                            <i>Design, Automation and Test in Europe Conference (DATE)</i> 2027
+                        </p>
+                        <p class="mt-0 mb-0 small text-muted d-none d-sm-block">Proposed a placement-guided resynthesis framework that traces post-placement timing-critical paths back to AIG cones for localized optimization, reducing final delay by up to 32% on EPFL benchmarks.</p>
+                        <p class="mt-1 mb-0 small">
+                            <a class="pr-3 no-break" target="_blank" href="src/files/date_2027_coneopt.pdf"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a class="pr-3 no-break" href="src/files/date_2027_coneopt.bib" download><i class="fas fa-quote-right"></i> BibTeX</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
             <!-- Desktop版本 -->
             <div class="d-none d-md-block">
                 <div class="row no-gutters border-bottom border-gray">
